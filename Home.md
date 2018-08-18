@@ -1,7 +1,7 @@
 How to lighting talks:
 - Usa imagenes grandes y tan poco texto como sea posible. La idea es insipirar para que consulten sobre tu tema, no indicar todos los detalles del "como" se logró.
 - Si no les gusta usar imágenes, de forma alternativa pueden usar sólo texto.
-  Ej: el https://en.wikipedia.org/wiki/Takahashi_method (* sólo texto, a lo más 2/3 palabras por slide)
+  Ej: el https://en.wikipedia.org/wiki/Takahashi_method (TL;DR: sólo texto, a lo más 2/3 palabras por slide)
 - Les recomiendo partir la presentación hablando del punto principal en un minuto o en 1 slide, para después simplemente ahondar sobre el tema.
 - La idea es compartir la mayor cantidad de ideas en el corto periodo de tiempo que tenemos.
 
