@@ -6,9 +6,9 @@
 - La idea es compartir la mayor cantidad de ideas en el corto periodo de tiempo que tenemos.
 
 ### Lighting talks pasadas
-  - [Introducción a Angular y Rails](https://docs.google.com/presentation/d/1G9njyqUiJzWe6w83hOmRiJWvL-531XPbB2tdduyuS3A/edit?usp=sharing_eip&ts=5b7db192)
-  - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit?usp=sharing)
-  - [Cucumber: testeo de aplicaciones a alto nivel](https://github.com/4talent-4evidence/hiringupSurvey/). (Andreina y Matías)
-  - [Mailcatcher: trabajar con correos en ambientes de desarrollo y staging.](https://mailcatcher.me/) (Andreina y Matías)
+  - [Introducción a Angular y Rails](https://docs.google.com/presentation/d/1G9njyqUiJzWe6w83hOmRiJWvL-531XPbB2tdduyuS3A/edit?usp=sharing_eip&ts=5b7db192) (Claudio Alvarado)
+  - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit?usp=sharing) (Rodrigo Fernández)
+  - [Cucumber: testeo de aplicaciones a alto nivel](https://github.com/4talent-4evidence/hiringupSurvey/). (Andreina Gomez y Matías Bustamante)
+  - [Mailcatcher: trabajar con correos en ambientes de desarrollo y staging.](https://mailcatcher.me/) (Andreina Gomez y Matías Bustamante)
   - [Sentry: administrar y trabajar con los errores en RunTime en Rails.](
- https://sentry.io/welcome/) (Andreina y Matías)
+ https://sentry.io/welcome/) (Andreina Gomez y Matías Bustamante)
