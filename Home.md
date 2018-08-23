@@ -8,3 +8,6 @@
 ### Lighting talks pasadas
   - [Introducción a Angular y Rails](https://docs.google.com/presentation/d/1G9njyqUiJzWe6w83hOmRiJWvL-531XPbB2tdduyuS3A/edit?usp=sharing_eip&ts=5b7db192)
   - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit?usp=sharing)
+  - Cucumber: testeo de aplicaciones a alto nivel. (Andreina y Matías)
+  - Mailcatcher: trabajar con correos en ambientes de desarrollo y staging. (Andreina y Matías)
+  - Sentry: administrar y trabajar con los errores en RunTime en Rails. (Andreina y Matías)
