@@ -7,4 +7,4 @@
 
 ### Lighting talks pasadas
   - [Introducción a Angular y Rails](https://docs.google.com/presentation/d/1G9njyqUiJzWe6w83hOmRiJWvL-531XPbB2tdduyuS3A/edit?usp=sharing_eip&ts=5b7db192)
-  - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit#slide=id.g3fdd1277e3_0_123)
+  - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit?usp=sharing)
