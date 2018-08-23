@@ -1,7 +1,10 @@
-How to lighting talks:
+### How to lighting talks:
 - Usa imagenes grandes y tan poco texto como sea posible. La idea es insipirar para que consulten sobre tu tema, no indicar todos los detalles del "como" se logró.
 - Si no les gusta usar imágenes, de forma alternativa pueden usar sólo texto.
   Ej: el [método Takahashi](https://en.wikipedia.org/wiki/Takahashi_method) (TL;DR: sólo texto, a lo más 2/3 palabras por slide)
 - Les recomiendo partir la presentación hablando del punto principal en un minuto o en 1 slide, para después simplemente ahondar sobre el tema.
 - La idea es compartir la mayor cantidad de ideas en el corto periodo de tiempo que tenemos.
 
+### Lighting talks pasadas
+  - [Introducción a Angular y Rails](https://docs.google.com/presentation/d/1G9njyqUiJzWe6w83hOmRiJWvL-531XPbB2tdduyuS3A/edit?usp=sharing_eip&ts=5b7db192)
+  - [React / Rails; 2 Proyectos, 1 Dominio](https://docs.google.com/presentation/d/1ofh_sIZMCsNJKUgqMub5e-72n_AdxsxsD_dNJq_W2n4/edit#slide=id.g3fdd1277e3_0_123)
