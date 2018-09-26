@@ -12,3 +12,8 @@
   - [Mailcatcher: trabajar con correos en ambientes de desarrollo y staging.](https://mailcatcher.me/) (Andreina Gomez y Matías Bustamante)
   - [Sentry: administrar y trabajar con los errores en RunTime en Rails.](
  https://sentry.io/welcome/) (Andreina Gomez y Matías Bustamante)
+
+
+### Ideas para charlas
+ - Rubocop / linter
+ - Ruby Transactions
