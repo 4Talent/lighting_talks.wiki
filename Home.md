@@ -12,7 +12,7 @@
   - [Mailcatcher: trabajar con correos en ambientes de desarrollo y staging.](https://mailcatcher.me/) (Andreina Gomez y Matías Bustamante)
   - [Sentry: administrar y trabajar con los errores en RunTime en Rails.](
  https://sentry.io/welcome/) (Andreina Gomez y Matías Bustamante)
-  - [Introducción a HiringUp][https://docs.google.com/presentation/d/127-m1cQCQTHeEOu1ypbzNQIgeMvyPnngm1n8tBhUvaE/edit#slide=id.g5053524305_0_10] (José Rojas)
+  - [Introducción a HiringUp](https://docs.google.com/presentation/d/127-m1cQCQTHeEOu1ypbzNQIgeMvyPnngm1n8tBhUvaE/edit#slide=id.g5053524305_0_10) (José Rojas)
 
 ### Ideas para charlas
  - Rubocop / linter
