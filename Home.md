@@ -17,3 +17,6 @@
 ### Ideas para charlas
  - Rubocop / linter
  - Ruby Transactions
+
+### Otras charlas
+  - [NOT SPAM](https://docs.google.com/presentation/d/1e1B3DNXbISUyeihKVlramlOjxd52HVAHXB8IKMyd7zs/edit?usp=sharing) (Rodrigo Fernández)
